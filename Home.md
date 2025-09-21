@@ -18,5 +18,12 @@ Click on iso file, you can see highlighted part.
 
 <img width="1116" height="966" alt="image" src="https://github.com/user-attachments/assets/d87ddb8a-98c1-4f2c-a124-a5a9d01afbdb" />
 
+3. As shown below click on 64 bit ISO – Enterprise download
+
+<img width="1520" height="698" alt="image" src="https://github.com/user-attachments/assets/0658dafe-eead-438b-a676-cbee710b89b1" />
+
+refer the link: https://www.microsoft.com/en-in/evalcenter/download-windows-11-enterprise
+
+and it will downloaded on to you windows,
 
 
